@@ -1,0 +1,6 @@
+{
+  "name": "AI Master Academy",
+  "description": "Mobile-first AI learning and development platform teaching beginners to build AI apps, chatbots, Android apps, games, websites, and online businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
